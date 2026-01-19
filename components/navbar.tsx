@@ -16,7 +16,7 @@ export default function Navbar() {
             <div className="w-8 h-8 bg-accent rounded-lg flex items-center justify-center">
               <span className="text-accent-foreground font-bold">⚡</span>
             </div>
-            <span className="text-xl font-bold text-foreground">Al Abdullah Batteries</span>
+            <span className="text-xl font-bold text-foreground">Al Abdullah Battery</span>
           </Link>
 
           {/* Desktop Menu */}
